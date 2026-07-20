@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NY英会話辞書</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="NY英会話">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="app"></div>
+
+<nav id="tab-bar" class="tab-bar">
+  <a href="#/home" data-route="home" class="tab-item">
+    <span class="tab-icon">🏠</span><span>ホーム</span>
+  </a>
+  <a href="#/search" data-route="search" class="tab-item">
+    <span class="tab-icon">🔍</span><span>検索</span>
+  </a>
+  <a href="#/practice" data-route="practice" class="tab-item">
+    <span class="tab-icon">📝</span><span>練習</span>
+  </a>
+  <a href="#/favorites" data-route="favorites" class="tab-item">
+    <span class="tab-icon">⭐</span><span>お気に入り</span>
+  </a>
+  <a href="#/myitems" data-route="myitems" class="tab-item">
+    <span class="tab-icon">🧳</span><span>マイアイテム</span>
+  </a>
+</nav>
+
+<script src="js/utils.js"></script>
+<script src="js/data.js"></script>
+<script src="js/templateFiller.js"></script>
+<script src="js/speech.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/router.js"></script>
+<script src="js/views/common.js"></script>
+<script src="js/views/home.js"></script>
+<script src="js/views/phraseList.js"></script>
+<script src="js/views/phraseDetail.js"></script>
+<script src="js/views/search.js"></script>
+<script src="js/views/favorites.js"></script>
+<script src="js/views/myItems.js"></script>
+<script src="js/views/myItemEdit.js"></script>
+<script src="js/views/practice.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
